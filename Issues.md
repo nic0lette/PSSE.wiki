@@ -1,0 +1,1 @@
+Hey I'm not part of the people developing this. In fact i am a basic end user. We can't open issues, even though you asked us to in your last release. Can you change this repositories settings so that we can open them? because i have a few
