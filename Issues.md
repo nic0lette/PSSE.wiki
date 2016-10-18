@@ -1,1 +1,3 @@
 Hey I'm not part of the people developing this. In fact i am a basic end user. We can't open issues, even though you asked us to in your last release. Can you change this repositories settings so that we can open them? because i have a few
+
+-- It would be best to address these to https://github.com/supercarotte/PSSE since he's much more likely to have time to address them. Alternatively I'd mention something on gbatemp: https://gbatemp.net/threads/psse-pokemon-shuffle-save-editor.396499/
